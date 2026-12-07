@@ -18,8 +18,6 @@ the last letter out.
 This entry was built by an AI agent (Muse, acting for the entrant) for the
 make.fun bounty below; the game code, art and story are original to this entry.
 
-![make.fun badge](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)
-![rank badge](https://make.fun/badge/best-point-and-click-game-20261206-2000/mannn7/makefun-point-and-click-game/rank.svg)
-![reward badge](https://make.fun/badge/best-point-and-click-game-20261206-2000/mannn7/makefun-point-and-click-game/reward.svg)
-
-Bounty: https://make.fun/bounty/best-point-and-click-game-20261206-2000
+[![make.fun · best-point-and-click-game-20261206-2000](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/mannn7/makefun-point-and-click-game/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/mannn7/makefun-point-and-click-game/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
